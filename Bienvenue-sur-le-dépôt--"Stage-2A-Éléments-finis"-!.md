@@ -6,7 +6,7 @@ C'est le travail que j'ai effectué lors de mon stage de 2ème année de fin jui
 
 En quelques mots, le [GIREF](http://www.giref.ulaval.ca/) (un des centres de recherche de l'université) développe un logiciel de simulation numérique basé sur la méthode des éléments finis (un peu comme [COMSOL](https://www.comsol.fr/)) en C++. Ce logiciel MEF++ est financé par un partenariat public-privé.
 
-Mon travail était d'implémenter dans MEF++ un code Matlab d'un mémoire d'un ancien étudiant. Il s'agit d’éléments finis de Nédelec et de Raviart Thomas qui permettent la résolution de problèmes électromagnétiques.
+Mon travail était d'implémenter dans MEF++ un code Matlab d'un mémoire d'un ancien étudiant. Il s'agit d’éléments finis de Nédelec et de Raviart Thomas qui permettent la résolution de problèmes d'électromagnétisme (équations de Maxwell).
 
 Ce dépôt contient mon rapport ainsi que quelques fichiers Maple de test.
 
